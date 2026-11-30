@@ -6,4 +6,6 @@ def log(*args, **kwargs):
     print(*args, **kwargs, file=output_file)  # Write to file
 
 
+
+
 output_file.close()
