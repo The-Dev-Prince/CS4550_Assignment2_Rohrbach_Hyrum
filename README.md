@@ -1,15 +1,15 @@
 # CS4550 Assignment 2
 
-Starter workspace for implementing the assignment in PHP, Python, and JavaScript with Node.js. Each implementation is kept separate so it can be developed and run independently.
-
-This repository contains structure only; assignment behavior has not been implemented. Use the assignment handout as the source of truth for requirements.
+This workspace has separate task-file templates for Java, Python, and JavaScript (Node.js). The task files are TODOs, not completed experiments. Result files are blank until actual program output or diagnostics are captured.
 
 ## Projects
 
-| Project | Location | Notes |
-| --- | --- | --- |
-| PHP | [`php/`](php/) | Composer metadata and a `src`/`tests` layout |
-| Python | [`python/`](python/) | Importable package under `src` and a `tests` directory |
-| JavaScript / Node.js | [`node/`](node/) | Node package with `src` and `tests` directories |
+| Project | Location |
+| --- | --- |
+| Java | [`java/`](java/) |
+| Python | [`python/`](python/) |
+| JavaScript / Node.js | [`node/`](node/) |
 
-Each project README contains its local layout and starter commands.
+Each project contains `task1` through `task4` and `task4_invalid` source templates. Captured output belongs in the matching files under `results/<language>/`. Do not fill result files until you have run the corresponding program or diagnostic.
+
+The handout also requires a comparison PDF and `AI_DISCLOSURE.md`; they are not included in this task-file scaffold.

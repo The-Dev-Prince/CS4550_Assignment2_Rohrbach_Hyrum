@@ -1,11 +1,11 @@
 # JavaScript / Node.js implementation
 
-The Node.js project is isolated in this directory. Add assignment code under `src/` and tests under `tests/`.
+Task templates are in `src/` as `task1.js` through `task4.js` and `task4_invalid.js`. Replace each TODO with your experiment. Save actual output under `..\results\node\` using the matching `.txt` filename.
 
-## Run tests
+## Run a task
 
 ```powershell
-npm test
+node src/task1.js
 ```
 
-The project uses Node's built-in test runner and has no third-party dependencies. Use the Node.js version required by the assignment.
+Repeat with `task2.js` through `task4.js`. Run `task4_invalid.js` separately to capture its diagnostic after adding the invalid-access experiment. Use the Node.js version required by the assignment.
