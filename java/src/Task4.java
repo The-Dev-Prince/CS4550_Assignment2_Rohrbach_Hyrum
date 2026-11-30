@@ -4,7 +4,7 @@ import java.io.PrintWriter;
 import java.nio.file.Files;
 import java.nio.file.Paths;
 
-public class Task1 {
+public class Task4 {
     private static PrintWriter outputFile;
 
     private static void log(Object msg) {
@@ -14,17 +14,25 @@ public class Task1 {
         }
     }
 
+
+    public static Runnable outerFunction() {
+        int y[] = {100};
+
+        Runnable innerFunction = () -> {
+            y[0] += 1;
+            log(y[0]);
+        };
+        return innerFunction;
+    }
+
+
     public static void main(String[] args) throws IOException {
         Files.createDirectories(Paths.get("results/java"));
-        outputFile = new PrintWriter(new FileWriter("results/java/task1.txt"));
+        outputFile = new PrintWriter(new FileWriter("results/java/task4.txt"));
 
-        log("result1 = fnA() && fnB()");
-        boolean result1 = fnA() && fnB();
-        log("Result of fnA() && fnB(): " + result1);
-
-        log("result2 = fnB() || fnA()");
-        boolean result2 = fnB() || fnA();
-        log("Result of fnB() || fnA(): " + result2);
+        Runnable savedFunction = outerFunction();
+        savedFunction.run();
+        savedFunction.run();
 
         outputFile.close();
     }

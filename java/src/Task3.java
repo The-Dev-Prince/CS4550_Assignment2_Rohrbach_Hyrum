@@ -4,7 +4,7 @@ import java.io.PrintWriter;
 import java.nio.file.Files;
 import java.nio.file.Paths;
 
-public class Task1 {
+public class Task3 {
     private static PrintWriter outputFile;
 
     private static void log(Object msg) {
@@ -14,18 +14,31 @@ public class Task1 {
         }
     }
 
+    public static class Box {
+        public int value;
+
+        public Box(int value) {
+            this.value = value;
+        }
+    }
+
+    public static void modifyValues(int paramA, Box paramObj) {
+        log("Inside modifyValues: paramA = " + paramA + ", paramObj.value = " + paramObj.value);
+        paramA = 99;
+        paramObj.value = 99;
+        paramObj = new Box(500);
+        log("Inside modifyValues after modification: paramA = " + paramA + ", paramObj.value = " + paramObj.value);
+    }
+
     public static void main(String[] args) throws IOException {
         Files.createDirectories(Paths.get("results/java"));
-        outputFile = new PrintWriter(new FileWriter("results/java/task1.txt"));
+        outputFile = new PrintWriter(new FileWriter("results/java/task3.txt"));
 
-        log("result1 = fnA() && fnB()");
-        boolean result1 = fnA() && fnB();
-        log("Result of fnA() && fnB(): " + result1);
-
-        log("result2 = fnB() || fnA()");
-        boolean result2 = fnB() || fnA();
-        log("Result of fnB() || fnA(): " + result2);
-
+        int a = 10;
+        Box b = new Box(10);
+        log("Before modifyValues: a = " + a + ", b.value = " + b.value);
+        modifyValues(a, b);
+        log("After modifyValues: a = " + a + ", b.value = " + b.value);
         outputFile.close();
     }
 }
