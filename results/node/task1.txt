@@ -1,0 +1,6 @@
+result1 = fnA() && fnB()
+fnA called
+Result of fnA() && fnB(): false
+result2 = fnB() || fnA()
+fnB called
+Result of fnB() || fnA(): true

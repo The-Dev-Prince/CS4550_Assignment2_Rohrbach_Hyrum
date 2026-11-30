@@ -1,0 +1,4 @@
+Before call:     a = 10, obj.value = 10
+Inside function: paramA = 99, paramObj.value = 500
+After call:      a = 10, obj.value = 99
+Same object?     true
