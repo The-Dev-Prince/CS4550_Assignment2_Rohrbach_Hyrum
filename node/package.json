@@ -1,0 +1,9 @@
+{
+  "name": "cs4550-assignment2-node",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

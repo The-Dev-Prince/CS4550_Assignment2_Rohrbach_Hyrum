@@ -1,0 +1,10 @@
+{
+  "name": "cs4550/assignment2-php",
+  "description": "PHP starter for CS4550 Assignment 2",
+  "type": "project",
+  "autoload": {
+    "psr-4": {
+      "Assignment2\\": "src/"
+    }
+  }
+}
