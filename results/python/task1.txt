@@ -1,4 +1,2 @@
-Before call:     a = 10, obj.value = 10 (id=2315033258512)
-Inside function: paramA = 99, paramObj.value = 500 (id=2315033258576)
-After call:      a = 10, obj.value = 99 (id=2315033258512)
-Same object?     True
+Left: 5 Right: 15 Total: 20 x: 15
+Total: 20 x: 15

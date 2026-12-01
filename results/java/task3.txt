@@ -1,0 +1,4 @@
+Before modifyValues: a = 10, b.value = 10
+Inside modifyValues: paramA = 10, paramObj.value = 10
+Inside modifyValues after modification: paramA = 99, paramObj.value = 500
+After modifyValues: a = 10, b.value = 99
